@@ -1,0 +1,14 @@
+# AETHER deterministic sample: indexed tetrahedron with explicit vertex normals
+o aether_tetrahedron
+v 0.0 1.25 0.0
+v -1.0 -0.75 0.9
+v 1.0 -0.75 0.9
+v 0.0 -0.75 -1.05
+vn 0.0 0.4 1.0
+vn -0.7 -0.4 0.5
+vn 0.7 -0.4 0.5
+vn 0.0 -0.4 -1.0
+f 1//1 3//3 2//1
+f 1//2 2//2 4//2
+f 2//3 3//3 4//3
+f 3//1 1//1 4//4

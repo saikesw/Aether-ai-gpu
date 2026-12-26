@@ -1,0 +1,8 @@
+# AETHER · AI Virtual GPU Studio — Python 3.11+ on Windows 10/11 (uses asyncio.TaskGroup)
+# Verified with: PySide6-Essentials 6.12.1, shiboken6 6.12.1,
+# opencv-python 4.11.0.86, numpy 1.25.1, Pillow 10.0.0, httpx 0.27.0.
+PySide6-Essentials>=6.8,<7
+opencv-python>=4.10,<5
+numpy>=1.25,<2.3
+Pillow>=10,<12
+httpx>=0.27,<0.29
