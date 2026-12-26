@@ -1,0 +1,7 @@
+build/
+build-cmake/
+data/api_key.dpapi
+*.obj
+*.exp
+*.ilk
+*.pdb
