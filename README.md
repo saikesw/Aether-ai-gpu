@@ -1,3 +1,5 @@
+## 真诚感谢LINUX.DO论坛的诸位佬友
+## https://linux.do
 # AETHER · AI 虚拟显卡
 
 ### 让 AI 负责理解意图，让数学负责落笔。
