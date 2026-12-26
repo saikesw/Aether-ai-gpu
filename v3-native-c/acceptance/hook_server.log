@@ -1,0 +1,5 @@
+PIPE_SERVER listening on \\.\pipe\aether_gpu_ipc ...
+PIPE_SERVER sender connected
+PIPE_SERVER stream received packets=84 bytes=13296 frames=12 draws=12 presents=12 commands(yuv=0) error=none
+PIPE_SERVER RESULT PASS frames=12 width=320 height=240 heap_used=2764800 heap_limit=67108864 last_frame_hash=6347b6f6b56d965b
+cache frames=12 width=320 height=240 heap_used=2764800 heap_limit=67108864

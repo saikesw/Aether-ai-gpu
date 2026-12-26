@@ -1,0 +1,7 @@
+gateway=https://tokenrhythm.studio/v1 model=deepseek-v4.1-flash-1214 key_source=Windows_DPAPI_blob dpapi_required_if_no_env=yes
+requests=5 succeeded=5 failed=0 concurrency_requested=5 concurrency_effective=5 max_active=5 total_attempts=5 elapsed_ms=1948.746 prompt_tokens=1285 completion_tokens=678 total_tokens=1963
+request[0] ok=1 http=200 attempts=1 latency_ms=1447.724 tokens=379 tool=aether.render.draw_frame shading=blinn_phong parsed(vertex=24 triangle=12 lights=3 gamma=1 cull=0) error=
+request[1] ok=1 http=200 attempts=1 latency_ms=1712.133 tokens=394 tool=aether.render.draw_frame shading=blinn_phong parsed(vertex=24 triangle=12 lights=3 gamma=1 cull=0) error=
+request[2] ok=1 http=200 attempts=1 latency_ms=1948.314 tokens=461 tool=aether.render.draw_frame shading=blinn_phong parsed(vertex=24 triangle=12 lights=3 gamma=1 cull=0) error=
+request[3] ok=1 http=200 attempts=1 latency_ms=1452.862 tokens=346 tool=aether.render.draw_frame shading=blinn_phong parsed(vertex=24 triangle=12 lights=3 gamma=1 cull=0) error=
+request[4] ok=1 http=200 attempts=1 latency_ms=1697.770 tokens=383 tool=aether.render.draw_frame shading=blinn_phong parsed(vertex=24 triangle=12 lights=3 gamma=1 cull=0) error=

@@ -1,0 +1,22 @@
+; ILLUSTRATIVE ONLY — DO NOT INSTALL, PUBLISH OR TEST-SIGN ON THE HOST.
+; Replace with a real WDK-generated package, catalog, architecture and signature in an isolated VM.
+[Version]
+Signature="$Windows NT$"
+Class=Display
+ClassGuid={4d36e968-e325-11ce-bfc1-08002be10318}
+Provider=%Aether% 
+DriverVer=12/25/2026,0.0.0.1
+
+[Manufacturer]
+%Aether%=AetherModels,NTamd64
+[AetherModels.NTamd64]
+; Root-enumerated software device template. Not a hardware ID for any existing graphics adapter.
+%AetherDeviceDesc%=AetherInstall,Root\AetherIddBlueprint
+[AetherInstall]
+; A real package would list CopyFiles/ServiceBinary for the signed .sys and CoInstallers as required.
+CopyFiles=AetherFiles
+[AetherFiles]
+; aether_idd_blueprint.sys would be produced only by a separate WDK project in a VM.
+[Strings]
+Aether="AETHER Blueprint (uncompiled, do not install)"
+AetherDeviceDesc="AETHER IddCx blueprint virtual display — documentation only"

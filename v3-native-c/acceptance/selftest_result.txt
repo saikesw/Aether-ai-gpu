@@ -1,0 +1,8 @@
+AETHER native C11 GPU selftest: AETHER deterministic software GPU core 2.0.0 (C11, x64)
+CUBE_C11_VS_NUMPY_FP64_REFERENCE frames=1 width=320 height=240 psnr_db=inf mae=0.000000000000 pixel_match_percent=100.000000000 channel_match_percent=100.000000000 max_abs_diff=0 differing_channels=0
+GDI_PRESENT hidden_native_window rows=240 expected_positive=1
+DETERMINISM run1_hash=6347b6f6b56d965b run2_hash=6347b6f6b56d965b identical=1 frames=12 draws=12 presents=12 mae=0.000000000000
+DETERMINISM_METRICS psnr_db=inf mae=0.000000000000 pixel_match_percent=100.000000000
+HEAP_QUOTA configured=65536 required_frame=230400 add_result=-4 rejected=1 heap_used_after=0
+.AETH_RELOAD frame_count=12 width=320 height=240 heap_used=2764800 all_frames_equal=1
+YUV444_BT709_C11_VS_NUMPY_FP64_REFERENCE frames=1 width=96 height=64 psnr_db=inf mae=0.000000000000 pixel_match_percent=100.000000000 channel_match_percent=100.000000000 max_abs_diff=0 differing_channels=0

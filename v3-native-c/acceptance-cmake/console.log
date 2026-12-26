@@ -1,0 +1,10 @@
+AETHER native C11 GPU selftest: AETHER deterministic software GPU core 2.0.0 (C11, x64)
+CUBE_C11_VS_NUMPY_FP64_REFERENCE: PSNR=inf dB MAE=0.000000000000 pixel_match=100.000000000% max_abs_diff=0
+GDI_PRESENT hidden native window rows=240 (expected > 0)
+DETERMINISM run1_hash=6347b6f6b56d965b run2_hash=6347b6f6b56d965b identical=1 frames=12 draws_total=12 presents=12
+cache frames=12 width=320 height=240 heap_used=2764800 heap_limit=33554432
+HEAP_QUOTA configured=65536 required_frame=230400 add_result=-4 rejected=1 heap_used_after=0
+.AETH_RELOAD frame_count=12 width=320 height=240 heap_used=2764800 all_frames_equal=1
+.AETH_LOAD_QUOTA limit=100000 payload=2764800 rejected=1
+YUV444_BT709_C11_VS_NUMPY_FP64_REFERENCE: PSNR=inf dB MAE=0.000000000000 pixel_match=100.000000000% max_abs_diff=0
+SELFTEST PASS (results written to acceptance-cmake\selftest_result.txt)

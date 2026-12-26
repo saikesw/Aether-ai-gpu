@@ -1,0 +1,5 @@
+manual_selector_request=0 pending_selection_width=200 overlay_active_after_second_click=1 overlay_visible=1
+overlay_exstyle=0x080000a8 required_mask=0x080000a8 style_ok=1 (WS_EX_TRANSPARENT|NOACTIVATE|TOPMOST|TOOLWINDOW)
+grant_rect=(80,80,200,140) expected=(80,80,200,140) rect_ok=1 workarea=(0,0,1366,728)
+frames_delivered_before_minimize=1
+real_ShowWindow_SW_MINIMIZE_release=1 release_ms=10.058 guard_thread_enabled=1 restore_does_not_regrant=1 overlay_active_final=0
