@@ -1,0 +1,35 @@
+# Secrets and local configuration — never publish
+.env
+.env.*
+!.env.example
+**/data/settings.json
+**/data/api_key.dpapi
+**/data/cache/
+**/data/logs/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local build trees and compiler intermediates
+**/build/
+**/build-cmake/
+*.obj
+*.exp
+*.ilk
+*.pdb
+*.lib
+
+# Local logs / temporary screenshots / scratch files
+debug.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
